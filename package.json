@@ -12,7 +12,7 @@
     "deploy": "./scripts/deploy"
   },
   "dependencies": {
-    "@babel/core": "7.0.0",
+    "@babel/core": "7.29.6",
     "@storybook/addon-notes": "^4.0.1",
     "@storybook/addon-options": "^4.0.1",
     "@storybook/addons": "^4.0.1",
